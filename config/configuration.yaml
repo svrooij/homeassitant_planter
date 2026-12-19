@@ -1,0 +1,6 @@
+# Keep the local development instance small: default_config enables discovery,
+# hardware, media, and cloud integrations that need unrelated runtime packages.
+frontend:
+config:
+http:
+  server_port: 8123
