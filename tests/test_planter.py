@@ -30,6 +30,24 @@ def test_hacs_manifest():
     assert hacs_manifest["name"] == "Planter"
 
 
+def test_integration_manifest_has_required_metadata():
+    manifest = json.loads(
+        (
+            Path(__file__).parents[1]
+            / "custom_components/planter/manifest.json"
+        ).read_text()
+    )
+
+    assert {
+        "domain",
+        "documentation",
+        "issue_tracker",
+        "codeowners",
+        "name",
+        "version",
+    }.issubset(manifest)
+
+
 async def _create_moisture_sensor(hass, sensor_id="sensor.plant_moisture"):
     """Create a registered percent moisture sensor on a test device."""
     source_entry = MockConfigEntry(domain="test_source")
