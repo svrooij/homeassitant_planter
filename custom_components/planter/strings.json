@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a planter",
+        "description": "Choose a moisture sensor that belongs to a Home Assistant device.",
+        "data": {
+          "device_id": "Moisture sensor device"
+        }
+      },
+      "select_sensor": {
+        "title": "Select a moisture sensor",
+        "description": "Choose the moisture sensor on this device to monitor.",
+        "data": {
+          "moisture_sensor": "Moisture sensor"
+        }
+      }
+    },
+    "error": {
+      "invalid_device": "Choose a device with a supported moisture sensor."
+    },
+    "abort": {
+      "already_configured": "This moisture sensor is already configured.",
+      "invalid_sensor": "Choose a moisture sensor on the selected device."
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "needs_water": "Needs water",
+      "too_much_water_given": "Too much water given"
+    }
+  }
+}
