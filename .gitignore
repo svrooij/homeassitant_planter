@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Home Assistant runtime data
+/config/*
+!/config/configuration.yaml
+!/config/custom_components
