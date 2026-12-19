@@ -356,4 +356,3 @@ async def test_setup_does_not_create_device_when_source_device_is_missing(hass):
     assert not await hass.config_entries.async_setup(entry.entry_id)
     assert len(dr.async_get(hass).devices) == before
     assert dr.async_get(hass).async_get(device.id) is not None
-
